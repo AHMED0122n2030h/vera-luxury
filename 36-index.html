@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VÉRA | Luxury Real Estate &amp; Architecture</title>
+<meta name="description" content="VÉRA presents exclusive architectural residences. Discover architecture shaped around the art of living.">
+<meta name="theme-color" content="#171916">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VÉRA | Beyond the Ordinary. Into Exceptional Living.">
+<meta property="og:description" content="Exclusive properties, architectural excellence, sophisticated living.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171916'/%3E%3Cpath d='M7 9l9 15 9-15' fill='none' stroke='%23A58B65' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__panel"></div>
+  <div class="loader__inner">
+    <span class="loader__logo">VÉRA</span>
+    <span class="loader__count"><b id="loadCount">0</b>%</span>
+    <span class="loader__line"></span>
+  </div>
+</div>
+<div class="transition" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><i>View</i></span></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="VÉRA home" data-link>VÉRA</a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#properties" data-link>Properties</a>
+    <a href="#architecture" data-link>Architecture</a>
+    <a href="#about" data-link>About</a>
+    <a href="#contact" data-link>Contact</a>
+  </nav>
+  <button class="nav__toggle" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#properties" data-link><span>01</span>Properties</a>
+    <a href="#architecture" data-link><span>02</span>Architecture</a>
+    <a href="#about" data-link><span>03</span>About</a>
+    <a href="#contact" data-link><span>04</span>Contact</a>
+  </nav>
+  <p class="menu__foot">+1 (212) 555 0148<br>private@vera-estates.example</p>
+</div>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero__media" data-parallax-mouse="14">
+    <img src="hero.jpg" srcset="hero-sm.jpg 900w, hero.jpg 1600w" sizes="100vw" alt="A sculptural contemporary villa of stone and glass with an infinity pool at dusk" fetchpriority="high">
+  </div>
+  <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+  <div class="hero__shade"></div>
+  <div class="hero__content">
+    <p class="eyebrow reveal-line">Luxury Real Estate &amp; Architecture</p>
+    <h1 class="hero__title" aria-label="Beyond the Ordinary. Into Exceptional Living.">
+      <span class="line" aria-hidden="true"><span class="w">Beyond</span> <span class="w">the</span> <span class="w">Ordinary.</span></span>
+      <span class="line" aria-hidden="true"><span class="w"><em>Into</em></span> <span class="w"><em>Exceptional</em></span> <span class="w">Living.</span></span>
+    </h1>
+    <p class="hero__sub reveal-line">Discover architecture shaped around the art of living.</p>
+    <div class="hero__cta reveal-line">
+      <a class="btn btn--solid magnetic" href="#properties" data-link><span>Explore Properties</span></a>
+      <a class="btn btn--ghost magnetic" href="#about" data-link><span>Discover VÉRA</span></a>
+    </div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+  <div class="hero__coord" aria-hidden="true">40.7306° N<br>73.9866° W</div>
+</section>
+
+<section class="props" id="properties">
+  <header class="sec-head">
+    <p class="eyebrow">Featured Properties</p>
+    <h2 class="split">Three residences.<br><em>Three ways of living.</em></h2>
+  </header>
+
+  <article class="prop prop--a" id="prop-aurelia">
+    <a class="prop__img" href="#prop-aurelia" data-cursor="Explore" aria-label="Explore Villa Aurelia">
+      <div class="clip"><img src="p1.jpg" loading="lazy" alt="Villa Aurelia, travertine volumes above the Amalfi coast" width="1200" height="1600"></div>
+    </a>
+    <div class="prop__meta">
+      <span class="idx">01</span>
+      <h3>Villa Aurelia</h3>
+      <p class="loc">Amalfi Coast, Italy</p>
+      <dl>
+        <div><dt>Price</dt><dd>€ 14,500,000</dd></div>
+        <div><dt>Area</dt><dd>1,150 m²</dd></div>
+        <div><dt>Bedrooms</dt><dd>6</dd></div>
+      </dl>
+      <button class="link-btn" type="button" data-open="Villa Aurelia"><span>Explore property</span><i></i></button>
+    </div>
+  </article>
+
+  <article class="prop prop--b" id="prop-sahara">
+    <div class="prop__meta">
+      <span class="idx">02</span>
+      <h3>Casa Sahara</h3>
+      <p class="loc">Scottsdale, Arizona</p>
+      <dl>
+        <div><dt>Price</dt><dd>$ 9,200,000</dd></div>
+        <div><dt>Area</dt><dd>820 m²</dd></div>
+        <div><dt>Bedrooms</dt><dd>5</dd></div>
+      </dl>
+      <button class="link-btn" type="button" data-open="Casa Sahara"><span>Explore property</span><i></i></button>
+    </div>
+    <a class="prop__img" href="#prop-sahara" data-cursor="Explore" aria-label="Explore Casa Sahara">
+      <div class="clip"><img src="p2.jpg" loading="lazy" alt="Casa Sahara, a concrete and bronze desert residence" width="1400" height="1050"></div>
+    </a>
+  </article>
+
+  <article class="prop prop--c" id="prop-noir">
+    <a class="prop__img" href="#prop-noir" data-cursor="Explore" aria-label="Explore Lake House Noir">
+      <div class="clip"><img src="p3.jpg" loading="lazy" alt="Lake House Noir, a timber and glass retreat over still water" width="1200" height="1500"></div>
+    </a>
+    <div class="prop__meta">
+      <span class="idx">03</span>
+      <h3>Lake House Noir</h3>
+      <p class="loc">Lake Como, Italy</p>
+      <dl>
+        <div><dt>Price</dt><dd>€ 11,800,000</dd></div>
+        <div><dt>Area</dt><dd>960 m²</dd></div>
+        <div><dt>Bedrooms</dt><dd>4</dd></div>
+      </dl>
+      <button class="link-btn" type="button" data-open="Lake House Noir"><span>Explore property</span><i></i></button>
+    </div>
+  </article>
+</section>
+
+<section class="philo" id="architecture">
+  <div class="philo__bg"><img src="philo.jpg" loading="lazy" alt="Light falling through tall slot windows onto a stone floor" width="1800" height="1012"></div>
+  <span class="geo geo--1" aria-hidden="true"></span>
+  <span class="geo geo--2" aria-hidden="true"></span>
+  <span class="geo geo--3" aria-hidden="true"></span>
+  <div class="philo__inner">
+    <p class="eyebrow">Architectural Philosophy</p>
+    <h2 class="philo__title split-lines">
+      <span class="pl">Architecture is not</span>
+      <span class="pl">just about <em>space.</em></span>
+      <span class="pl pl--b">It's about how space</span>
+      <span class="pl pl--b">makes you <em>feel.</em></span>
+    </h2>
+    <p class="philo__txt reveal">Every VÉRA residence begins with light, proportion and silence. We commission architects who shape volume the way a sculptor shapes stone, so each room has a presence long before it is furnished.</p>
+  </div>
+</section>
+
+<section class="exp" id="experience">
+  <div class="exp__stage">
+    <canvas id="expCanvas" aria-hidden="true"></canvas>
+    <div class="exp__steps">
+      <div class="exp__step is-active" data-step="0"><span>01</span><h3>Form</h3><p>Monolithic volumes, cut with precision and set against the horizon.</p></div>
+      <div class="exp__step" data-step="1"><span>02</span><h3>Material</h3><p>Travertine, bronze and glass, chosen to age with grace.</p></div>
+      <div class="exp__step" data-step="2"><span>03</span><h3>Light</h3><p>Openings placed to follow the sun through every hour of the day.</p></div>
+    </div>
+    <p class="eyebrow exp__label">The VÉRA Experience</p>
+    <div class="exp__progress" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about__grid">
+    <div class="about__text">
+      <p class="eyebrow">About VÉRA</p>
+      <h2 class="split">A quiet house for <em>exceptional</em> homes.</h2>
+      <p class="reveal">Founded on the belief that a home should be experienced, not merely owned, VÉRA curates a small portfolio of architect-designed residences in eight of the world's most considered locations.</p>
+    </div>
+  </div>
+  <ul class="stats" id="stats">
+    <li><b data-count="120" data-suffix="+">0</b><span>Exclusive Properties</span></li>
+    <li><b data-count="18" data-suffix="+">0</b><span>Architectural Partners</span></li>
+    <li><b data-count="12" data-suffix="">0</b><span>Years of Excellence</span></li>
+    <li><b data-count="8" data-suffix="" data-pad="2">00</b><span>Premium Locations</span></li>
+  </ul>
+</section>
+
+<section class="cta" id="contact">
+  <div class="cta__bg"><img src="cta.jpg" loading="lazy" alt="A glass villa at twilight reflected in an infinity pool" width="1600" height="900"></div>
+  <div class="cta__shade"></div>
+  <div class="cta__inner">
+    <p class="eyebrow">Private Viewings</p>
+    <h2 class="split">Your Next Chapter<br><em>Begins Here.</em></h2>
+    <a class="btn btn--solid magnetic" href="#enquire" data-open="a private viewing"><span>Find Your Property</span></a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <a href="#top" class="footer__logo" data-link>VÉRA</a>
+      <p>Exclusive properties.<br>Architectural excellence.<br>Sophisticated living.</p>
+    </div>
+    <nav class="footer__col" aria-label="Footer">
+      <h4>Navigate</h4>
+      <a href="#properties" data-link>Properties</a>
+      <a href="#architecture" data-link>Architecture</a>
+      <a href="#about" data-link>About</a>
+      <a href="#contact" data-link>Contact</a>
+    </nav>
+    <address class="footer__col">
+      <h4>Contact</h4>
+      <p>18 Mercer Street<br>New York, NY 10013</p>
+      <a href="tel:+12125550148">+1 (212) 555 0148</a>
+      <a href="mailto:private@vera-estates.example">private@vera-estates.example</a>
+    </address>
+    <div class="footer__col footer__news">
+      <h4>Newsletter</h4>
+      <p>New residences, before they are public.</p>
+      <form id="newsForm" novalidate>
+        <label class="sr" for="email">Email address</label>
+        <input id="email" type="email" placeholder="Your email address" autocomplete="email" required>
+        <button type="submit" aria-label="Subscribe"><i></i></button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+  <div class="footer__mark" aria-hidden="true">VÉRA</div>
+  <div class="footer__bottom">
+    <p>© 2026 VÉRA Estates. All rights reserved. Fictional brand for design purposes.</p>
+    <ul class="social">
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a></li>
+      <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true">
+  <div class="modal__box">
+    <button class="modal__x" id="modalX" aria-label="Close">Close</button>
+    <p class="eyebrow">Private Enquiry</p>
+    <h3 id="mTitle">Enquire</h3>
+    <p class="modal__sub">Leave your details and a VÉRA advisor will contact you within one business day.</p>
+    <form id="enqForm" novalidate>
+      <label>Name<input type="text" name="name" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <button class="btn btn--solid" type="submit"><span>Request details</span></button>
+      <p class="form-msg" id="enqMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<script>setTimeout(function(){if(document.body.classList.contains("is-loading")){document.body.classList.remove("is-loading");var l=document.querySelector(".loader");if(l)l.style.display="none";document.querySelectorAll(".hero__title .w,.reveal-line").forEach(function(e){e.style.transform="none";e.style.opacity="1"})}},4500);</script>
+<noscript><style>.loader{display:none}body.is-loading{overflow:auto}</style></noscript>
+<script src="vendor.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
